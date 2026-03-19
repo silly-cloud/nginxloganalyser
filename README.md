@@ -1,5 +1,3 @@
-# nginxloganalyser
-
 # Nginx Log Analyzer
 
 🔍 Learn shell scripting by building a practical tool to analyze nginx access logs. Extract top IPs, paths, status codes, and user agents with shell commands.
